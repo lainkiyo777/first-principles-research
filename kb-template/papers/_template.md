@@ -11,6 +11,7 @@ url: ""
 verified: false
 claims: ""
 limitations: ""
+ingredients: []
 reviews_url: ""
 basis: ""
 sources: []

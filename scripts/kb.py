@@ -219,7 +219,7 @@ def cmd_search(kb, args):
     scored = []
     for eid, entry in entries.items():
         meta = entry["meta"]
-        text = " ".join(as_text(meta.get(k)) for k in ("title", "statement", "structure_signature", "citation", "claims"))
+        text = " ".join(as_text(meta.get(k)) for k in ("title", "statement", "structure_signature", "citation", "claims", "ingredients"))
         hits = len(query & tokens(text + " " + entry["body"]))
         if hits:
             scored.append((hits / len(query), eid, as_text(meta.get("title"))))

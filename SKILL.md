@@ -39,7 +39,7 @@ metadata:
 | 路线 | 触发信号 | 能力顺序 | 需要读取 |
 | --- | --- | --- | --- |
 | 快速回答 | 概念问题、单点判断 | 直接回答，不走流程 | 无 |
-| 解读论文 | “分析/解读这篇论文” | 问题拆解 → 假设审查 → 机制诊断（为什么有效、有哪些替代解释）→ 矛盾扫描；文献查新可选 | `references/first-principles.md`、`references/mechanism-diagnosis.md`、`references/contradictions.md` |
+| 解读论文 | “分析/解读这篇论文” | 问题拆解 → 假设审查 → 机制诊断（为什么有效、有哪些替代解释）→ 矛盾扫描 → 提取可复用组件；文献查新可选 | `references/first-principles.md`、`references/mechanism-diagnosis.md`、`references/contradictions.md`、`references/cross-domain.md`（第 4 节） |
 | 诊断异常结果 | “理论上更强却更差”“X 增加反而变差” | 评测审计 → 矛盾扫描 → 机制诊断 → 可区分实验 → 事前预测 → 极简实验 | `references/evaluation-audit.md`、`references/mechanism-diagnosis.md`、`references/discriminating-experiments.md`、`references/minimal-experiments.md`；模板 `templates/hypothesis-card.md` |
 | 评估想法 | “把 A+B+C 结合”“这个 idea 怎么样” | 问题拆解 → 假设审查（逐个组件的必要性）→ 文献查新快速档 → 审稿攻击快速档 → 价值判断 | `references/first-principles.md`、`references/literature.md`、`references/review-and-value.md` |
 | 审稿 | “帮我审稿”“模拟审稿人” | 评测审计 → 审稿攻击完整档（先判断贡献类型）→ 文献查新 → 价值判断 | `references/review-and-value.md`、`references/evaluation-audit.md`、`references/evidence-standards.md`、`references/literature.md`；模板 `templates/review-report.md` |
@@ -54,7 +54,7 @@ metadata:
 1. **问题：** 矛盾扫描 → 问题拆解 → 假设审查。
    问题门：能写成数学问题；有证据表明现有方法确实在此失败；说得出谁在乎。不通过就重新表述问题。
 2. **假设：** 跨领域迁移 → 写出能被实验区分的竞争解释 → 文献查新快速档 → 价值判断。
-   投入门：有解释在检索范围内未见报道、能在资源内检验、已写好事前预测。不通过就回到写竞争解释，或者换问题。
+   投入门：有解释在检索范围内未见报道、能在资源内检验、已写好事前预测；候选路线至少来自两类结构不同的方向，并写明选定的路线为什么胜过另一类。方向按改动的对象分类：模型结构；目标或损失；输入、数据与先验（含物理先验）；评测与测量；问题本身的重述。只有一类时，先回到假设段补出另一类；时间或资源实在不允许时，写明原因再过门。不通过就回到写竞争解释，或者换问题。
 3. **证据：** 评测审计 → 极简实验与可区分实验 → 机制诊断 → 文献查新深度档 → 审稿攻击完整档。
    证据门：核心主张达到其贡献类型的门槛（见 `references/evidence-standards.md`）。被证伪就记录边界、回到假设段；结果不确定就提高实验分辨率。
 4. **投入：** 完整研究设计（真实数据、基线、消融矩阵）→ 价值判断正式版 → 写入知识库。

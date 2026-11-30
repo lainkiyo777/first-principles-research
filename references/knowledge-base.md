@@ -43,7 +43,7 @@ python <skill目录>/scripts/kb.py --kb research-kb init
 | C 命题 | `claims/` | `kind`（observation / hypothesis / derivation / mechanism）、`statement`（可证伪的一句话）、`scope`（成立条件或适用边界）、`contribution_type`、`T`、`E`、`consensus`、`falsifier`（什么结果会推翻它）、`competing` |
 | X 实验 | `experiments/` | `design`、`design_type`（observation / on-off / intervention / dose-response / counterfactual）、`setting`、`prediction`（事前预测，实验前写）、`post_hoc`、`controls`、`positive_control`（passed / failed / none）、`seeds`、`result`（只写实际数据）、`verdict`（supports / refutes / inconclusive / pending）、`artifacts` |
 | T 工具 | `tools/` | `structure_signature`、`origin_field`、`assumptions`、`transfer_conditions`、`known_transfers` |
-| P 文献 | `papers/` | `citation`、`url`、`verified`（true / false）、`claims`、`limitations`、`reviews_url` |
+| P 文献 | `papers/` | `citation`、`url`、`verified`（true / false）、`claims`、`limitations`、`ingredients`（可复用组件，每项写结构签名、组件、依赖的假设；见 `references/cross-domain.md` 第 4 节）、`reviews_url` |
 
 原方案的七个库对应为：问题库 → Q；反直觉发现库 → 带 `contradiction_type` 的 Q 或 C；武器库 → T；失败假设库 → `status: refuted` 的 C；机制库 → `kind: mechanism` 且 E ≥ E3 的 C；实验库 → X；文献图谱 → P。
 
