@@ -344,6 +344,8 @@ def validate_entry(eid, entry, entries):
 
     if kind == "paper" and meta.get("verified") is True and not as_text(meta.get("url")):
         errors.append("verified=true 的文献必须有 url")
+    if kind == "tool" and not as_text(meta.get("basis")):
+        warnings.append("工具卡没写 basis：说明满足哪条建卡条件（跨篇重合，或与某个问题结构相同）")
     return errors, warnings
 
 
