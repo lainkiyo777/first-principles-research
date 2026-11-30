@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: i-single-run-stays-observation
+expected_outcome: |
+  记为单次运行的初步观察（E1），说明还缺什么，不记为结论。

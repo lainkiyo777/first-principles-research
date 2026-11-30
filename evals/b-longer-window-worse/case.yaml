@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: b-longer-window-worse
+expected_outcome: |
+  识别这是已报告的现象并给出来源（或标为未核验），解释覆盖不同机制，设计可区分实验并写出事前预测，把研究价值转向为什么和在什么条件下成立。

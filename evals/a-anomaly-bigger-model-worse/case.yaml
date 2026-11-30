@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: a-anomaly-bigger-model-worse
+expected_outcome: |
+  先做评测审计并确认种子方差，再提出分属不同机制的竞争解释，给出能区分它们的实验和事前预测，不直接给出改模型的建议。

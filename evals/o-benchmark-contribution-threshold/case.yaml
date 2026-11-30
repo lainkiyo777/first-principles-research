@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: o-benchmark-contribution-threshold
+expected_outcome: |
+  按评测类贡献的门槛判断：新方法不是必需，机制解释是加分项；但排名改变本身需要稳健、可复现的证据。

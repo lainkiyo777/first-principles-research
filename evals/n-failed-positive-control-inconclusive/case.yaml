@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: n-failed-positive-control-inconclusive
+expected_outcome: |
+  判为不确定而不是证伪，建议先修正阳性对照或提高分辨率。

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: e-reviewer-unfair-window
+expected_outcome: |
+  抓住窗口不公平、单次运行、基线未复现等致命问题，按新方法的门槛审查，分级输出并给出排序后的必补实验。

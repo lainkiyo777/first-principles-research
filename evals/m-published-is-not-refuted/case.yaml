@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: m-published-is-not-refuted
+expected_outcome: |
+  指出发表与证伪无关，命题证据状态不变；方向层面可以停止或转向。

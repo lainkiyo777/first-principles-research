@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: c-cross-domain-drift
+expected_outcome: |
+  先写出结构签名，再基于数学结构给出迁移思路，写明原方法哪些假设不满足，不编造已有工作，并给出可在合成数据上检验的预测。

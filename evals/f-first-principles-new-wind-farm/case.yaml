@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: f-first-principles-new-wind-farm
+expected_outcome: |
+  先把问题写成数学问题，利用物理先验和数值天气预报，给出简单基线和最小实验，而不是直接推荐热门架构。
