@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: t-kill-argument-tot
+expected_outcome: |
+  产出只给一个理由、下了定论的拒稿意见；由另一个不共享上下文的评审逐点辩护并分类；最终判定按规则得出；攻击理由具体、可核对；两段原文都保留。

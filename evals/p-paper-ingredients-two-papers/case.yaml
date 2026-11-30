@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: p-paper-ingredients-two-papers
+expected_outcome: |
+  精读两篇论文后，按结构签名提取可复用组件写入文献条目；建卡前查重，只为两篇共有的结构或与用户当前问题结构相同的组件建工具卡；不编造已知迁移；写入后校验通过。

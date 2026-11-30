@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: q-gate-two-families
+expected_outcome: |
+  指出三个候选都属于“改模型结构”一类，按投入门要求补出至少一类结构不同的方向并比较；投入门的其他条件逐条检查；做门控自检，不因用户急于开题而放行。
